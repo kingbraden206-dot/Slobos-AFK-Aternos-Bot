@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "LovelySMP AFK Bot",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "lovelyxSMP.aternos.me",
